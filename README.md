@@ -1,16 +1,16 @@
-## Hi there 👋
+## # Halo, saya Indra (Indra-15) 👋
 
-<!--
-**Indra-15/Indra-15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Selamat datang di profil resmi GitHub saya (**Indra-15**). Saya memiliki ketertarikan di bidang pengembangan aplikasi Desktop dan Sistem Pendukung Keputusan (*Decision Support System*). Serta ketertarikan di bidang analisis data (*Data Analyst*)
 
-Here are some ideas to get you started:
+## 🚀 Proyek Utama
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Berikut adalah beberapa repositori publik yang telah saya kerjakan:
+
+* **[SPK-AHP-Ransel-Pendakian](https://github.com)** — Sistem Pendukung Keputusan (SPK) untuk pemilihan ransel pendakian terbaik menggunakan metode Analytical Hierarchy Process.
+  
+## 🛠️ Teknologi yang Digunakan
+* **Bahasa Pemrograman:** Java dan Python
+* **Database:** MySQL / PostgreSQL
+
+## 📫 Kontak & Media Sosial
+* **GitHub:** [@Indra-15](https://github.com)
