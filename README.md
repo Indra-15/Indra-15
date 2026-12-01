@@ -6,7 +6,7 @@ Selamat datang di profil resmi GitHub saya (**Indra-15**). Saya memiliki keterta
 
 Berikut adalah beberapa repositori publik yang telah saya kerjakan:
 
-* **[SPK-AHP-Ransel-Pendakian](https://github.com)** — Sistem Pendukung Keputusan (SPK) untuk pemilihan ransel pendakian terbaik menggunakan metode Analytical Hierarchy Process.
+* **[SPK-AHP-Ransel-Pendakian](https://github.com/Indra-15/SPK-AHP-Ransel-Pendakian)** — Sistem Pendukung Keputusan (SPK) untuk pemilihan ransel pendakian terbaik menggunakan metode Analytical Hierarchy Process.
   
 ## 🛠️ Teknologi yang Digunakan
 * **Bahasa Pemrograman:** Java dan Python
