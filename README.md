@@ -1,4 +1,4 @@
-## # Halo, saya Indra (Indra-15) 👋
+## # Halo, saya Indra👋
 
 Selamat datang di profil resmi GitHub saya (**Indra-15**). Saya memiliki ketertarikan di bidang pengembangan aplikasi Desktop dan Sistem Pendukung Keputusan (*Decision Support System*). Serta ketertarikan di bidang analisis data (*Data Analyst*)
 
